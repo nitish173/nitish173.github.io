@@ -120,7 +120,6 @@ static export requires. `public/.nojekyll` keeps GitHub Pages from running Jekyl
 Source code is MIT licensed — see [LICENSE](LICENSE). Built on
 [HasnainIrfan/3d-portfolio](https://github.com/HasnainIrfan/3d-portfolio).
 
-The bundled `public/models/adv_boy.glb` is **Adventurer Boy** by VoxelVidal, generated with Sloyd
-and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribution is shown
-in the site footer. Brand logos under `public/assets/logos/` belong to their respective owners.
-See [NOTICE](NOTICE).
+The bundled `public/models/astronaut.glb` is third-party work from Sketchfab with its own license and
+attribution terms; replace it or verify those terms before publishing. Brand logos under
+`public/assets/logos/` belong to their respective owners. See [NOTICE](NOTICE).

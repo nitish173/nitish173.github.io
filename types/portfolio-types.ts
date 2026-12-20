@@ -86,10 +86,8 @@ export interface TimelineProps {
   data: Experience[];
 }
 
-export interface HeroModelProps {
-  url: string;
-  targetHeight?: number;
-  rotationY?: number;
+export interface AstronautProps {
+  scale?: number;
   position?: [number, number, number];
 }
 
