@@ -7,6 +7,7 @@ import { About } from "@/components/sections/about";
 import { Services } from "@/components/sections/services";
 import { Projects } from "@/components/sections/projects";
 import { Experiences } from "@/components/sections/experiences";
+import { Resume } from "@/components/sections/resume";
 import { Contact } from "@/components/sections/contact";
 import { Footer } from "@/components/sections/footer";
 import { PageLoader } from "@/components/portfolio/page-loader";
@@ -23,6 +24,7 @@ export const HomePage: FC = () => (
       <Services />
       <Projects />
       <Experiences />
+      <Resume />
       <Contact />
       <Footer />
     </div>

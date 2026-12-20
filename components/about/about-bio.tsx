@@ -26,19 +26,22 @@ export const AboutBio: FC = () => {
       </h3>
       <p className="text-base leading-relaxed text-neutral-300 md:text-lg">
         I&apos;m a Senior Software Engineer with{" "}
-        <span className="font-semibold text-white">9+ years</span> of experience
-        building fintech platforms end to end — backend services and APIs, UI
-        architecture, design systems. I lead with clean architecture, clear
-        interfaces and a deep care for the people who use what we ship.
+        <span className="font-semibold text-white">10+ years</span> of
+        experience setting technical direction and building fintech platforms
+        end to end — backend services and APIs, UI architecture, design systems.
+        I lead cross-team initiatives, make high-stakes architecture calls, and
+        care deeply about the people who use what we ship.
       </p>
       <p className="mt-4 leading-relaxed text-neutral-400">
         At <span className="text-white">FalconX</span> since 2021, I led the
         frontend for <span className="text-white">FalconX 360</span> from an
         empty repository to a live trading and post-trade platform, then built
-        the credit team&apos;s UI from the ground up. Before that, at{" "}
-        <span className="text-white">ClearTax</span>, I architected GST
-        Reconciliation, shipped GST Desktop and led the consumer mobile app —
-        while mentoring engineers and setting the standards teams still work to.
+        and re-architected the credit platform UI. I led the subaccount pooling
+        migration across credit, trading, derivatives and platform teams, and
+        drove platform modernization — monorepo, pnpm and Rspack. Before that,
+        at <span className="text-white">ClearTax</span>, I led the UI platform
+        team, set org-wide frontend direction, and shipped GST Reconciliation,
+        GST Desktop and ClearTax Pro.
       </p>
 
       <p className="mt-4 leading-relaxed text-neutral-400">
@@ -52,6 +55,9 @@ export const AboutBio: FC = () => {
         <a href="#contact" className="btn-primary">
           <span>Start a conversation</span>
           <span aria-hidden>→</span>
+        </a>
+        <a href="#resume" className="btn-ghost">
+          <span>View resume</span>
         </a>
         <a href="#work" className="btn-ghost">
           <span>See past work</span>

@@ -40,11 +40,18 @@ Every string is typed and centralised in `constants/` — edit these files, no c
 | `constants/services-constants.ts` | The four service cards |
 | `constants/projects-constants.ts` | Pinned case-study showcase, product links and the details modal |
 | `constants/experience-constants.ts` | Experience timeline — organisations and dates only, no job titles |
+| `constants/resume-constants.ts` | One-page resume rendered in the Resume section, plus the PDF path shown in its download button |
 | `constants/seo-constants.ts` | Title, description, keywords, canonical URL, JSON-LD sections |
 | `constants/navigation-constants.ts` | Navbar links |
 
+The downloadable one-page PDF lives at `public/resume/Nitish_Kumar_Resume_OnePage.pdf`.
+When the resume changes, update both `constants/resume-constants.ts` and that PDF so the
+rendered HTML in the Resume section and the download stay in sync.
+
 Two blocks of copy are inline in components rather than constants: the About bio
 (`components/about/about-bio.tsx`) and the contact intro (`components/contact/contact-details.tsx`).
+The Resume section is rendered by `components/sections/resume.tsx` and
+`components/resume/resume-document.tsx` from `constants/resume-constants.ts`.
 
 ### Known placeholders
 

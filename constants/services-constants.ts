@@ -9,7 +9,7 @@ export const SERVICES: Service[] = [
     icon: "/assets/logos/react.svg",
     bullets: [
       "Design systems & component libraries",
-      "Shared platform services & micro-frontends",
+      "Monorepo, build tooling & shared platform services",
       "Performance budgets & Core Web Vitals",
     ],
   },
@@ -21,8 +21,8 @@ export const SERVICES: Service[] = [
     icon: "/assets/logos/javascript.svg",
     bullets: [
       "Order, post-trade & credit flows",
-      "Real-time balances, cashflows & reporting",
-      "Exchange and custody integrations",
+      "Subaccount pooling, cashflows & reporting",
+      "Exchange, custody & loan integrations",
     ],
   },
   {
@@ -45,8 +45,8 @@ export const SERVICES: Service[] = [
     icon: "/assets/logos/react.svg",
     bullets: [
       "Retool & internal dashboards",
-      "CI/CD, monitoring & alerts",
-      "Code quality, security & hiring standards",
+      "CI/CD, observability & alerts",
+      "Security, code quality & hiring standards",
     ],
   },
 ];

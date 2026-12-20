@@ -30,7 +30,7 @@ export const Navbar: FC = () => {
         <div className="flex items-center justify-between py-3">
           <NavBrand />
 
-          <nav className="hidden sm:flex" aria-label="Primary">
+          <nav className="hidden lg:flex" aria-label="Primary">
             <ul className="nav-ul">
               {NAV_ITEMS.map((item) => (
                 <NavLink
@@ -42,14 +42,14 @@ export const Navbar: FC = () => {
             </ul>
           </nav>
 
-          <div className="hidden items-center sm:flex">
+          <div className="hidden items-center lg:flex">
             <HireMeButton />
           </div>
 
           <button
             type="button"
             onClick={() => setIsOpen((open) => !open)}
-            className="flex cursor-pointer text-neutral-300 hover:text-white sm:hidden"
+            className="flex cursor-pointer text-neutral-300 hover:text-white lg:hidden"
             aria-label="Toggle menu"
             aria-expanded={isOpen}
           >

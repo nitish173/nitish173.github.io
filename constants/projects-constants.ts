@@ -9,9 +9,10 @@ export const MY_PROJECTS: Project[] = [
     description:
       "Institutional trading and post-trade platform: orders, allocations, settlements and reporting in one system.",
     subDescription: [
-      "Led the frontend from an empty repository to a live product, owning architecture and stack decisions.",
-      "Oversaw the product's full lifecycle across several major rewrites without pausing live trading workflows.",
-      "Built shared data, auth and design-system layers reused across FalconX products.",
+      "Led frontend architecture for FalconX 360 from an empty repository to a live product, setting technical direction and owning stack and delivery decisions.",
+      "Guided the platform through several major rewrites and trade-offs without interrupting live trading workflows.",
+      "Built shared data, auth and design-system layers and standards adopted across product teams.",
+      "Led frontend platform modernization: monorepo setup, pnpm migration and Webpack to Rspack.",
       "Brought Retool into the engineering workflow so internal apps ship in days instead of weeks.",
     ],
     href: "https://www.falconx.io/falconx-360",
@@ -31,13 +32,14 @@ export const MY_PROJECTS: Project[] = [
     title: "FalconX Credit",
     category: "Credit & Lending",
     description:
-      "Credit trading platform covering borrowing, custom loan structures and cashflow tracking across wallets and custody.",
+      "Credit platform covering borrowing, custom loan structures, credit pool models and cashflow tracking across wallets and custody.",
     subDescription: [
-      "Built the credit UI from the ground up, then led its re-architecture for the next platform generation.",
-      "Led the subaccount pooling redesign, changing how balances and exposure are modelled.",
-      "Shipped a cashflow system that tracks every transaction across credit wallets, including custody interactions.",
-      "Integrated exchanges such as Bybit into credit borrowing and added support for collar and custom loans.",
-      "Worked across the Python/AWS backend too — service architecture, metrics, traces and alerts for credit flows.",
+      "Built the credit platform UI from the ground up, then led its re-architecture for the next platform generation.",
+      "Led the subaccount pooling migration from one subaccount per customer to multiple subaccounts, moving customer data and balances across credit, trading and derivatives wallets.",
+      "Designed credit pool models for lending and collateral structures while owning backend, UI and delivery across credit, trading, derivatives and platform teams.",
+      "Owned the credit cashflow system end to end, tracking every credit-wallet transaction including custody; drove dedicated credit vault segregation and customer data migration.",
+      "Added exchange integrations such as Bybit and structured/custom loan support across Python/AWS backend APIs.",
+      "Drove observability with metrics, traces and alerts; served as Security Champion.",
     ],
     href: "https://www.falconx.io/services/financing",
     linkLabel: "View financing",
@@ -84,7 +86,7 @@ export const MY_PROJECTS: Project[] = [
     description:
       "Consumer mobile app for tax filing, rated 4.4 stars on the Play Store.",
     subDescription: [
-      "Led the technical effort for the app: architecture, implementation and outcomes.",
+      "Led technical direction and delivery for the app: architecture, implementation and outcomes.",
       "Built shared UI platform services reused across ClearTax verticals.",
       "Drove performance, quality and release standards for the mobile surface.",
     ],

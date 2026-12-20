@@ -16,10 +16,10 @@ export const SITE_NAME = `${HERO_NAME} | ${HERO_ROLE}`;
 export const SITE_TITLE = `${HERO_NAME} | ${HERO_ROLE}`;
 
 export const SITE_DESCRIPTION =
-  "Senior Software Engineer at FalconX with 9+ years building fintech platforms — trading, credit and post-trade — across React, Python and AWS.";
+  "Senior Software Engineer at FalconX with 10+ years setting technical direction and building fintech platforms — trading, credit and post-trade — across React, Python and AWS.";
 
 export const SITE_TAGLINE =
-  "Fintech platforms for trading, credit and post-trade, built end to end.";
+  "Technical direction and fintech platforms for trading, credit and post-trade, built end to end.";
 
 export const OG_IMAGE = "/og.jpg";
 export const OG_IMAGE_ALT = `${HERO_NAME}, ${HERO_ROLE} portfolio`;
@@ -47,6 +47,9 @@ export const SITE_KEYWORDS = [
   "TypeScript Developer",
   "Python Developer",
   "AWS Developer",
+  "Technical Leadership",
+  "Cross-team Leadership",
+  "Platform Modernization",
   "Fintech Engineer",
   "Backend Engineer",
   "Observability",
@@ -65,7 +68,7 @@ export const SITE_KEYWORDS = [
 export const HOME_TITLE = `${HERO_NAME} | ${HERO_ROLE} & Frontend Architect`;
 
 export const HOME_DESCRIPTION =
-  "Senior Software Engineer at FalconX in Bangalore. 9+ years building trading, credit and post-trade platforms with React, Python and AWS.";
+  "Senior Software Engineer at FalconX in Bangalore. 10+ years setting technical direction and building trading, credit and post-trade platforms with React, Python and AWS.";
 
 export const SITE_SECTIONS = [
   {
@@ -94,6 +97,11 @@ export const SITE_SECTIONS = [
     name: "Experience",
     hash: "#experience",
     description: `Roles at FalconX, ClearTax and Bang The Table across ${HERO_NAME}'s career.`,
+  },
+  {
+    name: "Resume",
+    hash: "#resume",
+    description: `The one-page resume of ${HERO_NAME}, rendered as HTML with a downloadable PDF.`,
   },
   {
     name: "Contact",

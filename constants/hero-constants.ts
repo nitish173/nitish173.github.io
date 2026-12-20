@@ -19,14 +19,14 @@ export const HERO_ROLE = "Senior Software Engineer";
 export const HERO_LOCATION = "Bangalore, India";
 
 export const HERO_TAGLINE =
-  "I build software end to end — from the API to the pixel — with the architecture and care that make it scalable, clear and durable.";
+  "I set technical direction and build fintech platforms end to end — from the API to the pixel — with the architecture and care that make them scalable, clear and durable.";
 
 export const FLIP_WORDS = ["Thoughtful", "Scalable", "Durable"];
 
 export const HERO_SCOPE = "software, from the API to the pixel.";
 
 export const STATS: Stat[] = [
-  { value: "9+", label: "Years shipping software" },
+  { value: "10+", label: "Years shipping software" },
   { value: "0→1", label: "Products built from zero" },
   { value: "1000+", label: "Enterprises on tools I built" },
   { value: "35k", label: "Users on ClearTax Assistant" },

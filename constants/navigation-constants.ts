@@ -3,6 +3,7 @@ export const NAV_ITEMS = [
   { label: "whoami", href: "#about" },
   { label: "what i do", href: "#services" },
   { label: "ship log", href: "#work" },
+  { label: "resume", href: "#resume" },
   { label: "say hi", href: "#contact" },
 ] as const;
 

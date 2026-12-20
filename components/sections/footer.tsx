@@ -42,8 +42,8 @@ export const Footer: FC = () => {
             <span>{HERO_NAME}</span>
           </div>
           <p className="mt-3 text-sm text-neutral-400 max-w-sm">
-            Trading, credit and post-trade platforms — React, Python and AWS.
-            Say hi at{" "}
+            Technical direction and fintech platforms — trading, credit and
+            post-trade. Say hi at{" "}
             <a
               href={`mailto:${CONTACT_EMAIL}`}
               className="text-white hover:text-coral transition-colors"
